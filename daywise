@@ -118,7 +118,7 @@ Recap
   How to perform? 
         model representation + security framework 
  Model representation 
-        dfd diagram 
+ dfd diagram 
  notations 
    entity
    process 
@@ -130,5 +130,15 @@ Recap
 
  Post-test 
 https://forms.cloud.microsoft/r/E4Ds6W6YJR
+
+Day-6
+Recap
+1. Read the given scenario. Understand how the system works, who interacts with it, and what data it handles.
+2. Identify the system elements. List the external entities, processes, data flows, data stores, and trust boundaries.
+3. Draw a Data Flow Diagram (DFD). Show how data moves between system elements and where it crosses trust boundaries.
+4. Apply STRIDE. For each relevant element or interaction, ask questions using the applicable STRIDE categories to identify potential threats.
+5. Record the threats in the model. Describe each threat and link it to the affected element or interaction in the DFD.
+6. Map the elements to STRIDE
+
 
 
