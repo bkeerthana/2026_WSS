@@ -141,4 +141,17 @@ Recap
 6. Map the elements to STRIDE
 
 
+Day-7
+Attacker centric - Threat modeling - Attack Tree 
+
+Define the Root Goal: What is the attacker trying to achieve?
+Decompose into Sub-goals: Break down into smaller objectives
+Identify Attack Methods: List ways to achieve each sub-goal
+Apply AND/OR Logic: Determine relationships between nodes
+Assign Attributes: Feasibility, Cost, time, skill, detection likelihood
+Identify Mitigations: Map controls to attack paths
+
+
+
+
 
